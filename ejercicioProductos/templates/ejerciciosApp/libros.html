@@ -1,0 +1,88 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Libros</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f0f0f0;
+            margin: 0;
+            padding: 0;
+        }
+
+        h1 {
+            color: #333;
+            margin-top: 30px;
+        }
+
+        .tech-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 40px;
+            margin: 50px auto;
+            max-width: 1000px;
+        }
+
+        .category {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .category img {
+            width: 300px; 
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .category img:hover {
+            transform: scale(1.05);
+        }
+
+        .category button {
+            margin-top: 15px;
+            padding: 10px 25px;
+            font-size: 16px;
+            background-color: #0078ff;
+            border: none;
+            color: white;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .category button:hover {
+            background-color: #005bcc;
+        }
+    </style>
+</head>
+<body>
+    <h1>Libros</h1>
+
+    <div class="tech-container">
+        <div class="category">
+            <img src="{% static 'images/quijote.png' %}" alt="Don quijote">
+            <a href="/quijote/"><button>Don quijote</button></a>
+        </div>
+
+        <div class="category">
+            <img src="{% static 'images/dune.png' %}" alt="Dune">
+            <a href="/dune/"><button>Dune</button></a>
+        </div>
+
+        <div class="category">
+            <img src="{% static 'images/tom.png' %}" alt="El talentoso Mr. Ripley">
+            <a href="/tom/"><button>El talentoso Mr. Ripley</button></a>
+        </div>
+    </div>
+</body>
+</html>
+
